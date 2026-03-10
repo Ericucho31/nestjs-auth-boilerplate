@@ -1,0 +1,11 @@
+.git
+.gitignore
+node_modules/
+dist/
+test/
+*.md
+.env
+docker-compose.yml
+.eslintrc.js
+.prettierrc
+nest-cli.json
